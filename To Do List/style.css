@@ -1,0 +1,73 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #d6c6c6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10x rgba(red, green, blue, alpha);
+}
+
+h1 {
+     text-align: center;
+}
+
+.input-section { 
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px; 
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+}
+  
+button {
+     padding: 8px 12px;
+     background: #4CAF50;
+     color: white;
+     border: none;
+     cursor: pointer;
+     border-radius: 5px;
+}
+
+button:hover {
+    background: #4CAF50;
+}
+
+u1 {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+     display: flex;
+     justify-content: space-between;
+     padding: 8px;
+     margin-bottom: 8px;
+     background: #eee; 
+     border-radius: 5px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-btn {
+    background: red;
+    border: none;
+    color: white;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
